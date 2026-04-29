@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlantHome — Intelligenter Pflegeassistent für Zimmerpflanzen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green: #3F8E5C;
+      --mint: #C4EBC9;
+      --amber: #EF6C00;
+      --text: #1A1A1A;
+      --muted: #555;
+      --bg: #F8FAF8;
+      --card: #FFFFFF;
+      --radius: 12px;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--green);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .leaf { font-size: 3rem; line-height: 1; margin-bottom: 12px; }
+    header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+    header p { font-size: 1rem; opacity: 0.9; max-width: 480px; margin: 0 auto; }
+    main {
+      max-width: 680px;
+      margin: 40px auto;
+      padding: 0 20px;
+      flex: 1;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: var(--radius);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-secondary { background: var(--mint); color: var(--green); }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #999;
+      padding: 20px 16px 28px;
+    }
+    footer a { color: var(--green); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="leaf">🌿</div>
+  <h1>PlantHome</h1>
+  <p>Intelligenter Pflegeassistent für Zimmerpflanzen — Pflege nach echtem Bedarf, nicht nach Kalender.</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>Über die App</h2>
+    <p>PlantHome analysiert, wie deine Pflanze bei dir zuhause lebt: Topf, Substrat, Standort, gemessenes Licht und Jahreszeit. Daraus entstehen personalisierte Empfehlungen mit Begründung — kein blindes Einmal-die-Woche-Gießen mehr.</p>
+  </div>
+
+  <div class="card">
+    <h2>Datenschutz</h2>
+    <p>Alle Pflanzendaten bleiben lokal auf deinem Gerät. KI-Analysen nur mit ausdrücklicher Einwilligung. Keine Werbung, kein Tracking.</p>
+    <div class="cta-row">
+      <a href="privacy.html" class="btn btn-primary">Datenschutzerklärung lesen</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Kontakt</h2>
+    <p>Mark Altenschmidt · ASZ — Altenschmidt Software<br>
+    <a href="mailto:maltenschmidt@googlemail.com">maltenschmidt@googlemail.com</a></p>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2026 Mark Altenschmidt, ASZ · <a href="privacy.html">Datenschutzerklärung</a>
+</footer>
+
+</body>
+</html>
