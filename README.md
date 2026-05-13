@@ -1,37 +1,33 @@
-# docs-site — PlantHome GitHub Pages
+# PlantHome Privacy Publishing
 
-Statische Website mit Landing-Page und Datenschutzerklärung für den Play Store.
+Statische HTML-Seiten für GitHub Pages.
 
-## Dateien
+- `index.html` — Hauptdatenschutzerklärung (Verlinkung in Play Console)
+- `ai-privacy.html` — KI-Analyse-Datenschutz (in der App verlinkt, optional separat)
 
-| Datei | Inhalt |
-|---|---|
-| `index.html` | Landing-Page mit App-Kurzbeschreibung + Link zur Privacy |
-| `privacy.html` | Vollständige DSGVO-Datenschutzerklärung (DE) |
+## Push-Workflow
 
-Nur eine Sprache (DE) — PlantHome ist DE-first, EN-Übersetzung kann bei Bedarf als `privacy.en.html` ergänzt werden.
-
-## GitHub Pages aktivieren
-
-1. Repository auf GitHub öffnen (github.com/DEIN-USER/planthome)
-2. **Settings** → **Pages**
-3. Source: **Deploy from a branch**
-4. Branch: `main` | Folder: `/docs-site`
-5. **Save** klicken
-6. Nach ca. 1–2 Minuten ist die Seite live
-
-## Erwartete URLs nach Aktivierung
-
-```
-https://DEIN-GITHUB-USERNAME.github.io/planthome/
-https://DEIN-GITHUB-USERNAME.github.io/planthome/privacy.html
+```powershell
+cd D:/claude/Obsidian/planthome/privacy-publish
+git init
+git branch -M main
+git remote add origin https://github.com/<DEIN-USER>/planthome-privacy.git
+git add index.html ai-privacy.html README.md
+git commit -m "feat: publish privacy and ai-privacy pages"
+git push -u origin main
 ```
 
-Ersetze `DEIN-GITHUB-USERNAME` durch deinen GitHub-Nutzernamen.
+Danach auf github.com/<user>/planthome-privacy → Settings → Pages:
+- Source: Deploy from a branch
+- Branch: `main` / Folder: `/ (root)`
+- Save
 
-Die Privacy-URL `https://DEIN-GITHUB-USERNAME.github.io/planthome/privacy.html`
-trägst du im Play Store unter **Store-Einstellungen → Datenschutzrichtlinie** ein.
+Nach ~1 Min ist die URL aktiv: `https://<user>.github.io/planthome-privacy/`
 
-## Kein Build-Schritt erforderlich
+## Anbieter-Konsistenz
 
-Alle Styles sind inline/CDN. Die Seite funktioniert direkt nach dem Push ohne Build-Pipeline.
+Stand 2026-05-13: Alle Datenschutz-Quellen einheitlich auf **SolutionWorx / info@solutionworx.eu** umgestellt.
+- `release/PRIVACY.md` Sektion 9 → SolutionWorx
+- `privacy-publish/index.html` Sektion 9 → SolutionWorx
+- `privacy-publish/ai-privacy.html` Verantwortlicher → SolutionWorx (unverändert)
+- `app/src/main/res/raw/ai_privacy.md` → SolutionWorx (unverändert)

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlantHome — Datenschutz KI-Analyse</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.65; color: #222; background: #fafafa; }
+  h1, h2 { color: #2F6E47; }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
+  p { margin: 0.75rem 0; }
+  ul { padding-left: 1.5rem; margin: 0.75rem 0; }
+  li { margin: 0.35rem 0; }
+  code { background: #f1f5f3; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+  a { color: #3F8E5C; }
+  a:hover { text-decoration: underline; }
+  nav { background: #eaf2ec; padding: 0.75rem 1rem; border-radius: 6px; margin-bottom: 1rem; font-size: 0.92rem; }
+  nav a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+
+<h1>Datenschutz — KI-Analyse</h1>
+
+<nav><a href="./">Datenschutzerklärung</a><a href="ai-privacy.html">KI-Analyse-Datenschutz</a></nav>
+
+<p>PlantHome erkennt Pflanzen und mögliche Krankheiten auf Wunsch mithilfe einer Cloud-KI. Dieser Schritt ist <strong>optional</strong> — die App funktioniert auch ohne. Damit du genau weißt, was passiert, hier die wichtigsten Punkte in Klartext.</p>
+
+<h2>Was wird übertragen?</h2>
+<p>Wenn du eine KI-Analyse startest, sendet PlantHome an die Gemini-API:</p>
+<ul>
+  <li>dein <strong>Foto</strong>, vor dem Versand auf maximal 1024×1024 Pixel verkleinert und als JPEG komprimiert</li>
+  <li>deine optionale <strong>Symptom-Notiz</strong> (z. B. „Blätter hängen seit drei Tagen")</li>
+  <li>einen <strong>minimalen Pflanzen-Kontext</strong>: vermutete Art, falls vorhanden gemessener Lichtwert in Lux, Standort-Kategorie (z. B. „hell, ohne direkte Sonne")</li>
+</ul>
+<p>Nicht übertragen werden: dein Name, dein Standort (GPS), Geräte-IDs, Kontodaten oder andere Fotos aus deiner Galerie.</p>
+
+<h2>An wen gehen die Daten?</h2>
+<ul>
+  <li>Empfänger ist die <strong>Gemini-API von Google</strong> (Google LLC). Die Übertragung erfolgt verschlüsselt (HTTPS).</li>
+  <li>Google kann die Anfrage zur Verarbeitung auf Server <strong>außerhalb der EU, insbesondere in den USA</strong>, weiterleiten. Es gelten die Datenschutz- und Nutzungsbedingungen von Google für die Gemini-API.</li>
+</ul>
+
+<h2>Wann passiert das?</h2>
+<p>Nur nach deiner <strong>ausdrücklichen Einwilligung</strong>. Beim ersten KI-Scan fragt dich die App einmal — sagst du Ja, gilt die Einwilligung für künftige KI-Scans, bis du sie widerrufst. Ohne Einwilligung wird <strong>kein Bild</strong> an Google gesendet.</p>
+
+<h2>Was wird gespeichert?</h2>
+<ul>
+  <li>Dein Foto landet in der <strong>Pflanzen-Historie lokal auf deinem Gerät</strong>. Es bleibt dort, bis du es löschst.</li>
+  <li>Die KI-Antwort wird ebenfalls lokal in der Historie abgelegt und <strong>nicht erneut hochgeladen</strong>.</li>
+  <li>Google speichert nach eigener Auskunft die Anfragedaten der Gemini-API nicht dauerhaft für Trainingszwecke der allgemeinen Modelle. Maßgeblich bleibt die jeweils aktuelle Google-Richtlinie.</li>
+</ul>
+
+<h2>KI-Einschätzung statt Diagnose</h2>
+<p>KI-Ergebnisse helfen beim Hinschauen, sind aber <strong>eine KI-Einschätzung, keine absolute Diagnose</strong>. Bei Unsicherheit holst du am besten zusätzlich Rat bei einem Pflanzenexperten oder einer Gärtnerei ein.</p>
+
+<h2>Widerruf</h2>
+<p>Du kannst deine Einwilligung jederzeit unter <strong>Einstellungen → KI-Analyse erlauben</strong> zurückziehen. Ab dann werden keine weiteren Bilder an Google gesendet. Bereits lokal gespeicherte Historien-Einträge bleiben auf deinem Gerät, bis du sie selbst entfernst.</p>
+
+<h2>Verantwortlicher</h2>
+<p>Verantwortlich für die Verarbeitung im Sinne der DSGVO ist:</p>
+<p>SolutionWorx<br>
+Kontakt: <a href="mailto:info@solutionworx.eu">info@solutionworx.eu</a></p>
+<p>Fragen, Auskunfts- oder Löschwünsche zu deinen Daten kannst du an die oben genannte Adresse richten.</p>
+
+</body>
+</html>
